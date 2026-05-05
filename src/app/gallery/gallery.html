@@ -1,0 +1,17 @@
+<h1>{{abc}}</h1>
+<p class="text-danger" *ngIf="check">This is a random paragraph</p>
+<button (click)="mobileshow()">Mobile</button>
+<button (click)="laptopshow()">Laptop</button>
+
+<div class="row">
+    <div class="col-lg-6">
+        <div>
+            <img *ngIf="mobile" src="download.jfif" alt="">
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div>
+            <img *ngIf="laptop" src="images.jfif" alt="">
+        </div>
+    </div>
+</div>

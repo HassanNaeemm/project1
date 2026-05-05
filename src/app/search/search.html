@@ -1,0 +1,15 @@
+<div class="container">
+    <input type="text" [(ngModel)]="userinput" placeholder="Enter anything" (keyup)="search()">
+    <div class="row">
+
+        <div class="col-lg-4">
+            <img *ngIf="mobile" class="w-100" src="download.jfif" alt="Mobile">
+        </div>
+        <div class="col-lg-4">
+            <img *ngIf="laptop" class="w-100" src="images.jfif" alt="Laptop">
+        </div>
+        <div class="col-lg-4">
+            <img *ngIf="desktop" class="w-100" src="download.jfif" alt="Desktop">
+        </div>
+    </div>
+</div>

@@ -1,0 +1,26 @@
+<p>material works!</p>
+<mat-slide-toggle (click)="showpopup()">Toggle me!</mat-slide-toggle>
+
+
+<form class="example-form">
+  <mat-form-field class="example-full-width">
+    <mat-label>Number</mat-label>
+    <input type="text"
+           placeholder="Pick one"
+           aria-label="Number"
+           matInput
+           [formControl]="myControl"
+           [matAutocomplete]="auto">
+    <mat-autocomplete #auto="matAutocomplete">
+      @for (option of filteredOptions | async; track option) {
+        <mat-option [value]="option">{{option}}</mat-option>
+      }
+    </mat-autocomplete>
+  </mat-form-field>
+</form>
+
+
+<button *ngIf="buttonvar" matButton="elevated" (click)="showSnack()">Basic</button>
+<br/>
+<br/>
+<br/>

@@ -1,0 +1,19 @@
+<div class="container">
+    <h3>List Component</h3>
+    <hr/>
+    <div class="row">
+        <div class="col-lg-4" *ngFor="let item of mylist">
+            <div class="card">
+                <div class="card-header">
+                    <img src={{item.image}} class="card-img-top"/>
+                    <h3>{{item.firstName}}</h3>
+                </div>
+                <div class="card-body">
+                    <p>{{item.lastName}}</p>
+                    <p>{{item.phone}}</p>
+                </div>
+                <div class="card-footer"></div>
+            </div>
+        </div>
+    </div>
+</div>
