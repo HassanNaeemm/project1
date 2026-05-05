@@ -1,0 +1,1 @@
+import{Pb as r,Va as a,_a as n,pc as p,vb as i,wb as m}from"./chunk-NCGV57EF.js";var s=class o{constructor(t){this.sample=t;t.abc()}static \u0275fac=function(e){return new(e||o)(a(p))};static \u0275cmp=n({type:o,selectors:[["app-about"]],decls:2,vars:0,template:function(e,c){e&1&&(i(0,"p"),r(1,"about works!"),m())},encapsulation:2})};export{s as About};
